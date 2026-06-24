@@ -14,10 +14,13 @@
   <null name="listACL"/>
   <value name="webappLoad">yes</value>
   <value name="reloadWithDependentPackage">yes</value>
-  <null name="build"/>
+  <value name="build">1</value>
   <null name="description"/>
   <value name="created_date">24-06-2026 09:30:04 GMT</value>
   <null name="extendedProperties"/>
   <null name="target_server_version"/>
   <value name="isProjectPackage">true</value>
+  <value name="lastUpdated">2026-06-24T09:30:07.40936986Z</value>
+  <value name="wmProjectId">fla254b30e92044487b2f035ace6abdb37</value>
+  <value name="creator">gen-SIQA-Test gen-SIQA-Test</value>
 </Values>
